@@ -145,7 +145,7 @@ const getMe = async (user: IRequestUser) => {
             },
             doctor: {
                 include: {
-                    specialties: true,
+                    specialities: true,
                     appointments: true,
                     reviews: true,
                     prescriptions: true

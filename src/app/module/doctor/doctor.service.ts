@@ -40,7 +40,7 @@ const getAllDoctors = async (query: IQueryParams) => {
         .where({ isDeleted: false })
         .include({
             user: true,
-            specialties: {
+            specialities: {
                 include: {
                     specialty: true
                 }
@@ -64,7 +64,7 @@ const getDoctorById = async (id: string) => {
             user: true,
             specialities: {
                 include: {
-                    speciality: true
+                    specialty: true
                 }
             },
             appointments: {
